@@ -40,3 +40,29 @@ EASTER EGG TRACKER (Nov 24, 2026)
 - Worm Jokes (0 / 2) and Discoveries (0 / 4) are unchanged. Total is still 12.
 - Returning visitors keep their progress; homepage eggs they already found
   move to the Home Page group automatically.
+
+KINDLE PRE-ORDER (Nov 29, 2026)
+- Amazon link: https://www.amazon.com/dp/B0H9SRHZTM (opens in a new tab)
+- The Code Redeemer page: "Pre-order on Kindle" button beside "Contact the Author"
+- Homepage: pre-order line under "Explore My Work"
+- 1131 Press page: "Pre-order on Kindle" link on The Code Redeemer card
+
+RELEASE DATES (Nov 29, 2026)
+- Worm Jokes by Harper, Book One: paperback December 28, 2026 (shown on Worm Jokes and 1131 Press pages)
+- The Code Redeemer: paperback and Kindle February 16, 2027
+- 1131 Press page now lists Worm Jokes first, then The Code Redeemer
+
+WORM JOKES BY HARPER (Nov 29, 2026)
+- Book title everywhere is "Worm Jokes by Harper"; Wormy & Friends appears only in descriptions.
+- Cover added (assets/worm-jokes-cover.jpg) to: Worm Jokes page, 1131 Press card, homepage intro.
+- The Code Redeemer cover added to its 1131 Press card to match.
+- "Book One" kept for future Worm books.
+- Phone fixes: sun Easter egg moved off the title; Menu button readable on light pages.
+
+DISCOVERIES (Nov 29, 2026)
+- I Never Noticed That Before! is now described as planned (not in development) on the
+  Discoveries, 1131 Press, homepage and Meet the Author pages.
+- Intro title card changed from "Biblical Discoveries" to "Discoveries".
+- Discoveries page heading cleaned up: title I Never Noticed That Before!, subtitle
+  Things I Never Knew I Never Knew, description line, byline, then planned format
+  (90 Days of Discovering Overlooked Truths in Scripture). 1131 Press card matches.

@@ -946,3 +946,39 @@ body{overflow-x:hidden}.page-kicker{margin:0 0 14px;font-family:Arial,sans-serif
 /* Keep site-wide Easter eggs out of the way while the homepage intro plays. */
 body:has(#intro:not(.hidden)) .luci-whisper,
 body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
+
+/* Kindle pre-order links */
+.page-button-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.outline-button{border:1px solid #777;color:#eee}
+.outline-button:hover{border-color:#d51616;color:#fff}
+.red-button:hover{background:#b31010}
+.hero-preorder{margin:26px auto 0;max-width:560px;color:#bbb;font-size:.95rem;line-height:1.6}
+.hero-preorder a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid #d51616;white-space:nowrap}
+.hero-preorder a:hover{color:#ff4b4b}
+.press-title-card strong + a{margin-top:20px}
+.press-title-card strong + a + a{margin-top:10px}
+
+/* Worm Jokes release line */
+.wormy-release{margin:-6px auto 26px;color:#286ca5;font-weight:700;letter-spacing:.03em}
+
+/* Worm Jokes by Harper cover */
+.wormy-scene{background:#eadcc1}
+.worm-cover-card{width:auto;max-width:min(1000px,92vw);padding:0;background:none;box-shadow:none}
+.worm-cover-card img{display:block;width:auto;max-width:100%;max-height:88vh;margin:0 auto;filter:none}
+.worm-jokes-byline{margin:4px 0 18px;color:#e06f24;font-family:Georgia,serif;font-style:italic;font-size:clamp(1.6rem,4vw,2.8rem)}
+.worm-cover-figure{margin:6px auto 18px;max-width:min(640px,88vw)}
+.worm-cover-figure img{display:block;width:100%;height:auto;box-shadow:0 18px 45px rgba(30,60,90,.22);transform:rotate(-.6deg)}
+.wormy-release{margin:0 auto 26px}
+.press-cover{height:230px;margin:-10px 0 22px;display:flex;align-items:center;justify-content:center}
+.press-cover img{max-height:100%;max-width:100%;box-shadow:0 10px 26px rgba(0,0,0,.2)}
+@media(max-width:700px){.wormy-hero-page .sun-doodle{font-size:3.2rem;top:78px;right:5vw}}
+/* Readable Menu button on the light pages */
+.wormy-body .menu-toggle{color:#174d7a;border-color:#174d7a}
+.press-body .menu-toggle{color:#222;border-color:#555}
+
+/* Discoveries: planned book details */
+.discoveries-hero-page .sharing-line{font-family:Georgia,serif;font-weight:400;line-height:1.4;color:#eadbb9;margin:0 auto 18px}
+.planned-format{margin:22px auto 0;padding-top:18px;border-top:1px solid rgba(216,180,106,.35);max-width:560px;font-size:.95rem;line-height:1.6;color:#b9995e;letter-spacing:.02em}
+.planned-format em{font-family:Georgia,serif;color:#d7bd86}
+.planned-format-press{font-size:.95rem}
+@media(max-width:700px){.wide-break{display:none}}
