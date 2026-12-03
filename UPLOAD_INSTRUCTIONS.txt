@@ -1,7 +1,7 @@
 WARRENGHARPER.COM UPDATED WEBSITE FILES
 
 Upload the contents of this folder to the website root, preserving the assets
-subfolder. Replace the existing files when prompted.
+and tier7 subfolders. Replace the existing files when prompted.
 
 Important changes in this package:
 - The Code Redeemer paperback and Kindle publication date is February 16, 2027.

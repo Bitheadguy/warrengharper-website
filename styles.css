@@ -982,3 +982,9 @@ body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
 .planned-format em{font-family:Georgia,serif;color:#d7bd86}
 .planned-format-press{font-size:.95rem}
 @media(max-width:700px){.wide-break{display:none}}
+
+/* Bonus Easter egg (Tier 7 QR code from the book) */
+.egg-bonus{margin:26px 0 0;padding:14px 16px;border:1px solid rgba(143,224,176,.45);background:rgba(143,224,176,.06);
+  color:#8fe0b0;font-family:"Courier New",monospace;font-size:.85rem;letter-spacing:.08em;line-height:1.6}
+.egg-bonus-star{color:#e8c36a}
+.egg-bonus-note{display:block;color:#a9a9a9;font-family:Georgia,serif;letter-spacing:0;font-size:.9rem}

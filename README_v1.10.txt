@@ -66,3 +66,13 @@ DISCOVERIES (Nov 29, 2026)
 - Discoveries page heading cleaned up: title I Never Noticed That Before!, subtitle
   Things I Never Knew I Never Knew, description line, byline, then planned format
   (90 Days of Discovering Overlooked Truths in Scripture). 1131 Press card matches.
+
+HIDDEN TIER 7 PAGE (Dec 3, 2026)
+- New folder: tier7/index.html  ->  https://www.warrengharper.com/tier7/
+- Reached only from the QR code in The Code Redeemer. Not in the menu; hidden from search engines.
+- Shows ACCESS DENIED briefly, then ACCESS GRANTED, "No Top Secret Security Clearance Required,"
+  John 3:16 (KJV), a thank-you, and links to The Code Redeemer page and the homepage.
+- The TIER 7 menu button is unchanged and still shows ACCESS DENIED.
+- Keep this page live for as long as the book is in print.
+- Bonus Easter egg: visiting /tier7/ adds a "BONUS · Tier 7 access granted" line to the
+  Easter egg tracker. It does not change the 12-egg totals.

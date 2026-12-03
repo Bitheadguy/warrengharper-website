@@ -93,6 +93,20 @@
       if(count) count.textContent = `${n} / ${totals[section]} found`;
       if(bar) bar.style.width = n===0 ? "0%" : `${Math.min(100,n/totals[section]*100)}%`;
     });
+    // Bonus egg: the hidden Tier 7 page reached from the QR code in The Code Redeemer.
+    // Shown as an extra; it does not change the 12-egg totals.
+    let bonusFound=false;
+    try{ bonusFound = localStorage.getItem("wghBonusTier7")==="granted"; }catch{}
+    if(tracker){
+      let bonus=tracker.querySelector(".egg-bonus");
+      if(bonusFound && !bonus){
+        bonus=document.createElement("p");
+        bonus.className="egg-bonus";
+        bonus.innerHTML='<span class="egg-bonus-star">★</span> BONUS · Tier 7 access granted <span class="egg-bonus-note">— a reward for readers of <em>The Code Redeemer</em></span>';
+        const groups=tracker.querySelectorAll(".egg-progress-group");
+        (groups[groups.length-1]||tracker.querySelector("h2")).insertAdjacentElement("afterend",bonus);
+      }
+    }
   }
   function openTracker(){ updateTracker(); if(tracker) tracker.hidden=false; }
   document.getElementById("eggTrackerButton")?.addEventListener("click",openTracker);
