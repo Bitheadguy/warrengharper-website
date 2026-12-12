@@ -84,3 +84,13 @@ RELEASE DATES UPDATED (Dec 12, 2026)
 1131 PRESS WORDING (Dec 12, 2026)
 - 1131 Press page: "An Independent Press Founded by Warren G. Harper"; new opening sentence and search description.
 - Footers: "© 2026 Warren G. Harper · 1131 PRESS, LLC" (1131 Press page); "Published by 1131 PRESS, LLC" (homepage).
+
+LAYOUT FIXES (Dec 12, 2026)
+- 1131 Press intro: smaller heading, narrower centered text, no bold sentence.
+- The Code Redeemer: tags now only "Kindle & paperback: January 5, 2027", "Hardcover: January 12, 2027", "1131 Press".
+- Worm Jokes: white index-card background (faint blue lines, red header line) at the top; plain white behind the cartoons.
+- Meet the Author: "Warren G. Harper" on one line in Barlow Condensed.
+
+CONTACT PAGE (Dec 12, 2026)
+- Label "GET IN TOUCH"; heading "Contact Warren" on one line (Barlow Condensed), matching Meet the Author.
+- Red sphere from The Code Redeemer cover beside the heading (assets/contact-sphere.jpg); small on phones.

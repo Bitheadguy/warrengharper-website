@@ -988,3 +988,54 @@ body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
   color:#8fe0b0;font-family:"Courier New",monospace;font-size:.85rem;letter-spacing:.08em;line-height:1.6}
 .egg-bonus-star{color:#e8c36a}
 .egg-bonus-note{display:block;color:#a9a9a9;font-family:Georgia,serif;letter-spacing:0;font-size:.9rem}
+
+/* ===== Dec 12, 2026 layout fixes ===== */
+/* 1131 Press intro: heading and text centered together, shorter even lines */
+.press-hero h1{font-size:clamp(2.6rem,6vw,5.2rem);line-height:1.05}
+.press-hero .press-mission{max-width:640px;margin:0 auto 14px;font-size:1.02rem;line-height:1.75;text-wrap:balance}
+.press-hero .press-mission em{color:#ddd}
+
+/* Worm Jokes: white index card with faint blue lines and a red header line */
+.wormy-body{background:#fff}
+.wormy-body .site-header{background:rgba(255,255,255,.96)}
+.wormy-world{background:#fff}
+.wormy-hero-page{
+  background:
+    linear-gradient(to bottom,transparent 0,transparent 112px,rgba(214,62,62,.55) 112px,rgba(214,62,62,.55) 114px,transparent 114px),
+    linear-gradient(to bottom,#fff 0,#fff 114px,transparent 114px),
+    repeating-linear-gradient(to bottom,transparent 0,transparent 29px,rgba(40,108,165,.15) 29px,rgba(40,108,165,.15) 30px),
+    #fff;
+}
+.cartoon-gallery{background:#fff}
+@media(max-width:700px){
+  .wormy-hero-page{background:
+    linear-gradient(to bottom,transparent 0,transparent 74px,rgba(214,62,62,.55) 74px,rgba(214,62,62,.55) 76px,transparent 76px),
+    linear-gradient(to bottom,#fff 0,#fff 76px,transparent 76px),
+    repeating-linear-gradient(to bottom,transparent 0,transparent 27px,rgba(40,108,165,.15) 27px,rgba(40,108,165,.15) 28px),#fff}
+}
+
+/* Meet the Author: name on one line, in the site's condensed headline font */
+.about-hero-page h1{font-family:"Barlow Condensed",Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(3.2rem,8.5vw,8.5rem);line-height:.95;letter-spacing:.01em;margin:18px 0 26px}
+
+/* ===== Contact page (Dec 12, 2026) ===== */
+/* Heading matches Meet the Author: one line, condensed font */
+.contact-page h1{font-family:"Barlow Condensed",Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(3.2rem,7vw,7rem);line-height:.95;letter-spacing:.01em;margin:18px 0 26px}
+/* Red sphere from The Code Redeemer cover, for color (decorative) */
+.contact-with-sphere{position:relative;grid-template-columns:minmax(0,1fr) 330px;column-gap:clamp(30px,4vw,70px);align-items:start}
+.contact-main{min-width:0}
+.contact-sphere{padding-top:60px;pointer-events:none}
+.contact-sphere img{display:block;width:330px;height:330px;object-fit:cover;
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 46%,transparent 66%);
+          mask-image:radial-gradient(circle at 50% 50%,#000 46%,transparent 66%)}
+@media(max-width:1100px){
+  .contact-with-sphere{grid-template-columns:minmax(0,1fr) 250px}
+  .contact-sphere img{width:250px;height:250px}
+}
+/* Phones: small sphere tucked beside the two-line heading */
+@media(max-width:900px){
+  .contact-with-sphere{grid-template-columns:minmax(0,1fr)}
+  .contact-sphere{position:absolute;right:16px;top:178px;padding:0}
+  .contact-sphere img{width:104px;height:104px}
+}
+@media(max-width:380px){.contact-sphere{right:10px;top:185px}.contact-sphere img{width:88px;height:88px}}
+@media(max-width:340px){.contact-sphere{display:none}}
