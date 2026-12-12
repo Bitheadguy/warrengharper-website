@@ -95,3 +95,8 @@ CONTACT PAGE (Dec 12, 2026)
 - Label "GET IN TOUCH"; heading "Contact Warren" on one line (Barlow Condensed), matching Meet the Author.
 - Red sphere from The Code Redeemer cover beside the heading (assets/contact-sphere.jpg); small on phones.
 - Contact sphere: red lights pulse slowly; one of three tips flashes white about every 2.5 seconds. Still for visitors with reduced motion.
+
+CODE REDEEMER COVER GLARE (Dec 12, 2026)
+- The white cross glare on the cover starts dim and smaller, then blooms to full size once when the page opens.
+- Files: assets/cover-noglare.jpg (cover with glare removed) + assets/cover-glare.png (the glare layer).
+  assets/code-cover-final.jpg is unchanged and still used elsewhere on the site.
