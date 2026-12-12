@@ -76,3 +76,11 @@ HIDDEN TIER 7 PAGE (Dec 3, 2026)
 - Keep this page live for as long as the book is in print.
 - Bonus Easter egg: visiting /tier7/ adds a "BONUS · Tier 7 access granted" line to the
   Easter egg tracker. It does not change the 12-egg totals.
+
+RELEASE DATES UPDATED (Dec 12, 2026)
+- The Code Redeemer: Kindle and paperback January 5, 2027 (KDP); hardcover January 12, 2027 (IngramSpark)
+- Worm Jokes by Harper, Book One: paperback December 16, 2026
+
+1131 PRESS WORDING (Dec 12, 2026)
+- 1131 Press page: "An Independent Press Founded by Warren G. Harper"; new opening sentence and search description.
+- Footers: "© 2026 Warren G. Harper · 1131 PRESS, LLC" (1131 Press page); "Published by 1131 PRESS, LLC" (homepage).
