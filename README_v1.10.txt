@@ -94,3 +94,4 @@ LAYOUT FIXES (Dec 12, 2026)
 CONTACT PAGE (Dec 12, 2026)
 - Label "GET IN TOUCH"; heading "Contact Warren" on one line (Barlow Condensed), matching Meet the Author.
 - Red sphere from The Code Redeemer cover beside the heading (assets/contact-sphere.jpg); small on phones.
+- Contact sphere: red lights pulse slowly; one of three tips flashes white about every 2.5 seconds. Still for visitors with reduced motion.
