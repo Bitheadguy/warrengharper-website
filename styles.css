@@ -1073,3 +1073,24 @@ body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
 @keyframes coverGlareOnce{from{opacity:.55;transform:scale(.45)}to{opacity:1;transform:scale(1)}}
 @media(max-width:900px){.code-cover-figure .cover-glare-wrap>img:first-child{max-height:58vh}}
 @media (prefers-reduced-motion:reduce){.code-cover-figure .cover-glare{animation:none}}
+
+/* Worm Jokes: Buy on Amazon (Dec 15, 2026) */
+.wormy-button-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;justify-self:center;margin-top:24px}
+.wormy-button-row .wormy-page-button{margin-top:0}
+.wormy-buy-button{background:#164d78;color:#fff}
+.wormy-buy-button:hover{background:#0f3a5c}
+.hero-preorder-second{margin-top:8px}
+.press-title-card strong + a + a + a{margin-top:10px}
+
+/* ===== Reader Challenge (Dec 15, 2026) ===== */
+.reader-challenge{padding:100px clamp(22px,8vw,120px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,100px);background:#050505;border-top:1px solid #1d1d1d}
+.reader-challenge h2{font-family:Georgia,serif;font-size:clamp(2.3rem,5vw,4.5rem);line-height:1.08;margin:0}
+.reader-challenge p{color:#c9c9c9;line-height:1.75;margin:0 0 16px}
+.reader-challenge .challenge-button{display:inline-block;margin-top:10px;border-color:#d51616}
+@media(max-width:900px){.reader-challenge{grid-template-columns:1fr;gap:24px;padding:70px 22px}}
+.egg-challenge-note{margin:-4px 0 18px;font-size:.88rem;line-height:1.5;color:#aaa}
+.egg-challenge-note a{color:#fff;text-decoration:none;border-bottom:1px solid #d51616;white-space:nowrap}
+.egg-challenge-note a:hover{color:#ff4b4b}
+
+.nowrap{white-space:nowrap}
+@media(max-width:600px){.entry-sep{display:block;height:0;overflow:hidden}}

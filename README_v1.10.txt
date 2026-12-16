@@ -100,3 +100,21 @@ CODE REDEEMER COVER GLARE (Dec 12, 2026)
 - The white cross glare on the cover starts dim and smaller, then blooms to full size once when the page opens.
 - Files: assets/cover-noglare.jpg (cover with glare removed) + assets/cover-glare.png (the glare layer).
   assets/code-cover-final.jpg is unchanged and still used elsewhere on the site.
+
+WORM JOKES ON AMAZON (Dec 15, 2026)
+- Link: https://www.amazon.com/dp/B0HVZF4PTP (opens in a new tab)
+- Worm Jokes page: "Buy on Amazon" button beside "See the Cartoons"; release line "Book One · Paperback available now"
+- 1131 Press page: status "Paperback available now from 1131 Press" + "Buy on Amazon →"
+- Homepage: line under the Code Redeemer pre-order line
+
+GENRE (Dec 15, 2026)
+- The Code Redeemer is described everywhere as "a near-future conspiracy techno-thriller" (matches the business card).
+
+READER CHALLENGE (Dec 15, 2026)
+- The Code Redeemer page: "Reader Challenge / How many can you find?" section with a "Send Your Finds" button to the contact form (#reader-challenge).
+- Easter egg tracker: "Reading the novel? It hides dozens more. Take the Reader Challenge →" under The Code Redeemer group.
+- Contact page: "the Reader Challenge" added to the list of topics.
+
+TAB ICON (Dec 15, 2026)
+- Red sphere from The Code Redeemer cover: favicon.ico (site root) + assets/icons/ (16, 32, 192, 512 px and apple-touch-icon for iPhone home screens).
+- Intro opening screen: "1131 PRESS PRESENTS · 26-SECOND INTRO" (replaces "PROJECT LAUNCH · INTRO APPROX. 26 SECONDS").

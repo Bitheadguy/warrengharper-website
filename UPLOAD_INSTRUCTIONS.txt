@@ -26,3 +26,5 @@ Important changes in this package:
   4 Discoveries, and 12 total discoveries.
 
 After uploading, force-refresh the browser to clear cached CSS and JavaScript.
+
+- Worm Jokes by Harper paperback is live on Amazon: https://www.amazon.com/dp/B0HVZF4PTP
