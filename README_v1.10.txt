@@ -123,3 +123,4 @@ DEC 31, 2026
 - The Code Redeemer: Kindle January 5, 2027; paperback January 6, 2027; hardcover January 19, 2027.
 - The Code Redeemer page title now uses Barlow Condensed with normal line spacing (matches Meet the Author and Contact).
 - The Code Redeemer tags: Kindle, Paperback, Hardcover dates only ("1131 Press" tag removed so they fit on one line).
+- 1131 Press intro: "launches" changed to "launched"; the first two intro statements are left-aligned with red bullets; "Different books. One purpose..." is a centered bright red closing line.

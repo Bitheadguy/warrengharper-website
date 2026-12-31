@@ -5,7 +5,7 @@ and tier7 subfolders. Replace the existing files when prompted.
 
 Important changes in this package:
 - The Code Redeemer: Kindle January 5, 2027; paperback January 6, 2027; hardcover January 19, 2027 (IngramSpark).
-- Worm Jokes by Harper, Book One, paperback releases December 16, 2026 (no e-book planned).
+- Worm Jokes by Harper, Book One: paperback available now on Amazon (no e-book for now).
 - The four Worm Jokes website samples were replaced with approved Book One cartoons and include copyright notices.
 - The homepage intro now uses the approved counting-on-fingers Worm Joke instead of the former relationship cartoon.
 - The terminal intro sound was increased by 18 dB so it is clearly audible without overpowering later effects.

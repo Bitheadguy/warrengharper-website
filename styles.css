@@ -1098,3 +1098,8 @@ body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
 /* ===== Dec 31, 2026 ===== */
 /* The Code Redeemer title: condensed headline font with normal line spacing (lines no longer touch) */
 .code-main-copy h1{font-family:"Barlow Condensed",Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(3.6rem,8vw,8rem);line-height:.92;letter-spacing:.01em;margin:15px 0 30px}
+/* 1131 Press intro: two red-bullet statements, then the purpose line in bright red */
+.press-hero .press-mission{text-align:left;width:100%;max-width:600px;box-sizing:border-box;margin-left:auto;margin-right:auto;padding-left:22px;position:relative;text-wrap:pretty}
+.press-hero .press-mission::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:50%;background:#d51616}
+.press-hero .press-mission.press-purpose{text-align:center;padding-left:0;margin-top:26px;color:#ff4a4a;font-weight:600;font-size:1.18rem;line-height:1.6;letter-spacing:.01em;text-wrap:balance}
+.press-hero .press-mission.press-purpose::before{display:none}
