@@ -118,3 +118,8 @@ READER CHALLENGE (Dec 15, 2026)
 TAB ICON (Dec 15, 2026)
 - Red sphere from The Code Redeemer cover: favicon.ico (site root) + assets/icons/ (16, 32, 192, 512 px and apple-touch-icon for iPhone home screens).
 - Intro opening screen: "1131 PRESS PRESENTS · 26-SECOND INTRO" (replaces "PROJECT LAUNCH · INTRO APPROX. 26 SECONDS").
+
+DEC 31, 2026
+- The Code Redeemer: Kindle January 5, 2027; paperback January 6, 2027; hardcover January 19, 2027.
+- The Code Redeemer page title now uses Barlow Condensed with normal line spacing (matches Meet the Author and Contact).
+- The Code Redeemer tags: Kindle, Paperback, Hardcover dates only ("1131 Press" tag removed so they fit on one line).

@@ -1094,3 +1094,7 @@ body:has(#intro:not(.hidden)) .final-discovery{visibility:hidden}
 
 .nowrap{white-space:nowrap}
 @media(max-width:600px){.entry-sep{display:block;height:0;overflow:hidden}}
+
+/* ===== Dec 31, 2026 ===== */
+/* The Code Redeemer title: condensed headline font with normal line spacing (lines no longer touch) */
+.code-main-copy h1{font-family:"Barlow Condensed",Arial Narrow,Arial,sans-serif;font-weight:700;font-size:clamp(3.6rem,8vw,8rem);line-height:.92;letter-spacing:.01em;margin:15px 0 30px}
